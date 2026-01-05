@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "db:generate": "drizzle-kit generate:pg",
+    "db:push": "drizzle-kit push:pg",
+    "db:studio": "drizzle-kit studio",
+    "build:linux":"bun build src/index.ts --compile --outfile server --target bun-linux-x64",
+    "build:windows":"bun build src/index.ts --compile --outfile server.exe --target bun-windows-x64-baseline"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.8"
+  }
+}

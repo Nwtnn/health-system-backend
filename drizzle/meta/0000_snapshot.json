@@ -1,0 +1,93 @@
+{
+  "id": "e8e10e92-776b-4837-8aed-5c4da1091680",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "public.health_readings": {
+      "name": "health_readings",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "heart_rate": {
+          "name": "heart_rate",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "spo2": {
+          "name": "spo2",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "finger_detected": {
+          "name": "finger_detected",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "motion_detected": {
+          "name": "motion_detected",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "motion_count": {
+          "name": "motion_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "critical_alert": {
+          "name": "critical_alert",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "last_alert": {
+          "name": "last_alert",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "uptime": {
+          "name": "uptime",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "timestamp": {
+          "name": "timestamp",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {},
+  "schemas": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}
